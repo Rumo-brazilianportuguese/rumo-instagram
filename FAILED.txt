@@ -1,7 +1,0 @@
-STOPPED AT: T4 Reel
-
-WHAT HAPPENED:
-The test Reel was refused: upload the Reel video: HTTP 500: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': '{"success":false,"error":{"message":"unknown error"}}'}} (code None)
-
-WHAT TO DO:
-Post 1 is out and the launch date is NOT set yet. Tell Claude the message above.
