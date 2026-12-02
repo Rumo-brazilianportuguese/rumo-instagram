@@ -58,7 +58,14 @@
     "TRY BRAZILIAN PORTUGUESE FREE Comment START and we'll DM you the free 60-second start. 8 words · 4 questions · no sign-up · or tap the link in bio"
    ],
    "cta": "comment",
-   "cta_plan": "comment"
+   "cta_plan": "comment",
+   "pending": {
+    "container": "18100658750539650",
+    "slot": "2026-12-02T09:57:48Z",
+    "trial": false,
+    "since": "2026-12-02T09:58:21Z",
+    "caption": "Learn Brazilian Portuguese — start here\n\nLearning Brazilian Portuguese? Start here. What this account is, and the free way in.\n\nWant the free 60-second start? Comment START and we'll DM you the link: 8 words, 4 questions, no sign-up. Or tap the link in bio.\n\n#brazilianportuguese #learnportuguese #learnbrazilianportuguese #portuguesegrammar #portuguesebrasileiro"
+   }
   },
   {
    "id": "quiz-ser-estar-1",

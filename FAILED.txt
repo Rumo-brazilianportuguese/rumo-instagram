@@ -1,7 +1,0 @@
-STOPPED AT: T3 publish
-
-WHAT HAPPENED:
-Meta refused the Instagram key: Error validating access token: Session has expired on Wednesday, 18-Nov-26 15:00:00 PST. The current time is Wednesday, 02-Dec-26 01:40:28 PST.
-
-WHAT TO DO:
-The key in the secret META_TOKEN has expired or was revoked. Make a new one (setup page, 'Instagram key'), replace the secret META_TOKEN with it, then run the workflow again.
