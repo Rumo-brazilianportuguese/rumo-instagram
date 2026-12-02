@@ -416,7 +416,7 @@
      "kind": "cta"
     }
    ],
-   "status": "rendered",
+   "status": "published",
    "rank": 0,
    "order": 2,
    "gate": "passed",
@@ -447,13 +447,11 @@
    ],
    "cta": "bio",
    "cta_plan": "bio",
-   "pending": {
-    "container": "18100703282539650",
-    "slot": "2026-12-02T18:00:00Z",
-    "trial": false,
-    "since": "2026-12-02T19:01:02Z",
-    "caption": "Ser vs Estar in Brazilian Portuguese — 4-question quiz\n\nSer or estar? Can you get all 4? Round 1. Pick one, then swipe for the answer.\n\nIdentity vs state: the most important distinction in Portuguese.\n\nHow many did you get right? Tell us in the comments.\n\nSend this to your study buddy and compare scores.\n\nFree 60-second start: 8 words, 4 questions, no sign-up. Link in bio.\n\n#brazilianportuguese #learnportuguese #studyportuguese #learnbrazilianportuguese #portuguesegrammar"
-   }
+   "published_at": "2026-12-02T19:01:08Z",
+   "scheduled_at": "2026-12-02T18:00:00Z",
+   "cycle": 1,
+   "trial": false,
+   "ig_media": "18027273617708407"
   },
   {
    "id": "meaning-spoken-3-1",
@@ -73093,6 +73091,11 @@
   "2026-12-02T09:57:48Z": {
    "post": "brand-start-here",
    "media": "18651656008047138",
+   "trial": false
+  },
+  "2026-12-02T18:00:00Z": {
+   "post": "quiz-ser-estar-1",
+   "media": "18027273617708407",
    "trial": false
   }
  },
