@@ -38,6 +38,7 @@ class MetaError(Exception):
         self.subcode = (err or {}).get("error_subcode")
         self.transient = bool((err or {}).get("is_transient"))
         self.message = (err or {}).get("error_user_msg") or (err or {}).get("message") or str(body)[:300]
+        self.before_publish = False     # set by the kit: the error came before anything was published
         super().__init__(f"{what}: HTTP {status}: {self.message} (code {self.code}"
                          + (f"/{self.subcode}" if self.subcode else "") + ")")
 
@@ -172,8 +173,14 @@ class Meta:
                          data={"media_type": "CAROUSEL", "children": ",".join(children),
                                "caption": caption})["id"]
 
-    def reel(self, caption, cover_url=None, trial=None, audio_name="Rumo - original music"):
-        data = {"media_type": "REELS", "upload_type": "resumable", "caption": caption, "audio_name": audio_name}
+    def reel(self, caption, cover_url=None, trial=None, audio_name="Rumo - original music", video_url=None):
+        """video_url: Instagram fetches the video itself (the route Meta documents for Page keys).
+        Without it, the container waits for upload_video (resumable upload)."""
+        data = {"media_type": "REELS", "caption": caption, "audio_name": audio_name}
+        if video_url:
+            data["video_url"] = video_url
+        else:
+            data["upload_type"] = "resumable"
         if not trial:            # a trial Reel is shown to non-followers first: not shared to the grid
             data["share_to_feed"] = "true"
         if cover_url:

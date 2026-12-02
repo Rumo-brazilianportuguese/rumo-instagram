@@ -373,6 +373,28 @@ def _mark_pending(state, post, container, slot, trial):
              "Run the workflow again. If this repeats, tell Claude.")
 
 
+def _make_reel(client, post, label, trial=None):
+    """A Reel container that Instagram has finished processing (not published). Instagram first
+    fetches the video from its public address, the route Meta documents for Page keys; only if
+    Meta refuses that is the direct (resumable) upload tried."""
+    from rumo_host import host
+    from rumo_meta import MetaError
+    urls = host([post["cover"], post["video"]], label)       # cover first: the address check wants a JPEG
+    cover = urls[post["cover"]]
+    try:
+        cid, _ = client.reel(post["caption"], cover, trial=trial, video_url=urls[post["video"]])
+        client.wait_ready(cid, f"{post['id']} Reel")
+        return cid
+    except MetaError as e:
+        if e.token_problem or e.permission_problem or e.rate_limited:
+            raise
+        say(f"  Instagram could not take {post['id']} from its address ({str(e)[:160]}); trying a direct upload.")
+    cid, uri = client.reel(post["caption"], cover, trial=trial)
+    client.upload_video(cid, str(ROOT / post["video"]), uri)
+    client.wait_ready(cid, f"{post['id']} Reel")
+    return cid
+
+
 def _publish(client, state, post, slot, trial=False):
     """Make the post on Instagram. Returns None, or the MetaError that stopped it (err.made says
     whether a container was already recorded as pending)."""
@@ -380,12 +402,10 @@ def _publish(client, state, post, slot, trial=False):
     from rumo_meta import MetaError
     cap = post["caption"]
     label = f"{post['id']}-{post.get('cycle', 0) + 1}"
+    before = True
     try:
         if post.get("kind") == "reel":
-            cover = host([post["cover"]], label)[post["cover"]]
-            cid, uri = client.reel(cap, cover, trial="SS_PERFORMANCE" if trial else None)
-            _mark_pending(state, post, cid, slot, trial)
-            client.upload_video(cid, str(ROOT / post["video"]), uri)
+            cid = _make_reel(client, post, label, "SS_PERFORMANCE" if trial else None)
         else:
             urls = host(post["slides_jpg"], label)
             alts = post.get("alts") or []
@@ -394,10 +414,12 @@ def _publish(client, state, post, slot, trial=False):
             for k in kids:
                 client.wait_ready(k, f"{post['id']} slide")
             cid = client.carousel(kids, cap)
-            _mark_pending(state, post, cid, slot, trial)
-        client.wait_ready(cid, post["id"])
+            client.wait_ready(cid, post["id"])
+        _mark_pending(state, post, cid, slot, trial)
+        before = False
         mid = client.publish(cid)
     except MetaError as e:
+        e.before_publish = before
         e.made = bool(post.get("pending"))
         return e
     _done(state, post, slot, trial, mid)
@@ -504,10 +526,14 @@ def _post_slot(client, state, cfg, tz, slot, trial):
         pool = [p for p in _upcoming(state, 10 ** 6) if p["id"] not in skipped]
         if trial:
             pool = [p for p in pool if p.get("kind") == "reel"]
+        if not pool and trial and skipped:
+            break
         if not pool:
             _top_up(state, force=True)
             pool = [p for p in _upcoming(state, 10 ** 6) if p["id"] not in skipped
                     and (not trial or p.get("kind") == "reel")]
+        if not pool and skipped:
+            break
         if not pool:
             fail("queue", "Every post has gone out (the best ones twice).", "Tell Claude: time for new posts.")
         post = pool[0]
@@ -528,6 +554,18 @@ def _post_slot(client, state, cfg, tz, slot, trial):
             return True
         if err.token_problem or err.permission_problem:
             _meta_fail("posting", err)
+        if err.before_publish and not err.rate_limited and (post.get("kind") == "reel" or err.unclear):
+            # nothing went out: keep the post queued and fill this slot with the next one. A Reel that
+            # Instagram will not take today means no Reels this slot (each attempt can take minutes).
+            if post.get("kind") == "reel":
+                skipped.update(p["id"] for p in state["posts"] if p.get("kind") == "reel")
+            else:
+                skipped.add(post["id"])
+            note = f"{post['id']} could not be made on Instagram ({str(err)[:160]}); it stays queued."
+            say("  " + note)
+            state.setdefault("notes", []).append(note)
+            save_state(state)
+            continue
         if err.unclear or err.rate_limited:   # it may exist: keep the record, let the next run look
             fail("posting", f"{post['id']}: {err}",
                  "Nothing is posted twice: the next run checks Instagram first and finishes or retries it.")
@@ -835,19 +873,18 @@ def cmd_launch():
     # T4: a Reel is made and uploaded but NOT published (Meta drops unpublished ones after 24 h)
     reel = next((p for p in _upcoming(state, 30) if p.get("kind") == "reel"), None)
     if reel and _prepare(state, reel):
-        from rumo_host import host
         from rumo_meta import MetaError
         try:
-            cover = host([reel["cover"]], f"test-{reel['id']}")[reel["cover"]]
-            cid, uri = client.reel(reel["caption"], cover)
-            client.upload_video(cid, str(ROOT / reel["video"]), uri)
-            client.wait_ready(cid, "test Reel")
+            _make_reel(client, reel, f"test-{reel['id']}")
             say("T4 passed: a Reel was uploaded and accepted by Instagram (not published; it is the next Reel).")
         except MetaError as e:
             if e.token_problem or e.permission_problem:
                 _meta_fail("T4 Reel", e)
-            fail("T4 Reel", f"The test Reel was refused: {e}",
-                 "Post 1 is out and the launch date is NOT set yet. Tell Claude the message above.")
+            note = (f"T4: Instagram refused the test Reel ({str(e)[:200]}). Posting starts anyway: "
+                    "until this is fixed, a carousel goes out on Reel days. Tell Claude.")
+            say(note)
+            state.setdefault("notes", []).append(note)
+            save_state(state)
     now = _now(tz)
     launch = now.date() if now.hour < 12 else now.date() + timedelta(days=1)
     state["launch_date"] = launch.isoformat()
