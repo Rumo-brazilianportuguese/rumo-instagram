@@ -38,7 +38,7 @@
      "kind": "cta"
     }
    ],
-   "status": "rendered",
+   "status": "published",
    "written": true,
    "order": 1,
    "gate": "written",
@@ -59,13 +59,11 @@
    ],
    "cta": "comment",
    "cta_plan": "comment",
-   "pending": {
-    "container": "18100658750539650",
-    "slot": "2026-12-02T09:57:48Z",
-    "trial": false,
-    "since": "2026-12-02T09:58:21Z",
-    "caption": "Learn Brazilian Portuguese — start here\n\nLearning Brazilian Portuguese? Start here. What this account is, and the free way in.\n\nWant the free 60-second start? Comment START and we'll DM you the link: 8 words, 4 questions, no sign-up. Or tap the link in bio.\n\n#brazilianportuguese #learnportuguese #learnbrazilianportuguese #portuguesegrammar #portuguesebrasileiro"
-   }
+   "published_at": "2026-12-02T09:58:28Z",
+   "scheduled_at": "2026-12-02T09:57:48Z",
+   "cycle": 1,
+   "trial": false,
+   "ig_media": "18651656008047138"
   },
   {
    "id": "quiz-ser-estar-1",
@@ -73082,5 +73080,12 @@
   "username": "rumo.portuguese",
   "page": "Rumo - Brazilian Portuguese"
  },
- "connected_at": "2026-11-18T21:25:16Z"
+ "connected_at": "2026-11-18T21:25:16Z",
+ "slots": {
+  "2026-12-02T09:57:48Z": {
+   "post": "brand-start-here",
+   "media": "18651656008047138",
+   "trial": false
+  }
+ }
 }
