@@ -1,11 +1,11 @@
-Rumo Instagram — status written Wed 02 Dec 2026 19:01 UK time
+Rumo Instagram — status written Thu 03 Dec 2026 19:04 UK time
 
 Account: @rumo.portuguese   Launched: 2026-12-02
-Posted in the last 7 days: 2 (one a day at 18:00 UK, every other one a Reel).
-Next post: Thu 03 Dec 18:00 UK.
+Posted in the last 7 days: 3 (one a day at 18:00 UK, every other one a Reel).
+Next post: Fri 04 Dec 18:00 UK.
 Followers: 0 (2026-12-02).
 Trial Reels switch on by themselves at 200 followers.
-Waiting in the kit: 415 more posts (about 59 weeks).
+Waiting in the kit: 414 more posts (about 59 weeks).
 Results: no results from Instagram yet.
 
 Runs by itself every day. If a run fails, GitHub emails you; FAILED.txt says what to do.
