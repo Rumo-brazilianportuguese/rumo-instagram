@@ -1004,7 +1004,7 @@
      "story": true
     }
    ],
-   "status": "rendered",
+   "status": "published",
    "part": 1,
    "rank": 1,
    "order": 4,
@@ -1032,13 +1032,11 @@
    ],
    "cta": "bio",
    "cta_plan": "bio",
-   "pending": {
-    "container": "18100877246539650",
-    "slot": "2026-12-04T18:00:00Z",
-    "trial": false,
-    "since": "2026-12-04T18:03:10Z",
-    "caption": "Oi! Eu sou a Marina — a short A1 story in Brazilian Portuguese, part 1\n\nPart 1. Read the Portuguese first, then check the English.\n\nIn this story: ser & estar, greetings — look how much you can already say!\n\nHow much did you understand before reading the English?\n\nSave this for your next study session.\n\nAll 40 stories are free to read on rumopt.com.\n\nFree 60-second start: 8 words, 4 questions, no sign-up. Link in bio.\n\n#brazilianportuguese #learnportuguese #portuguesereading #gradedreader #portuguesebrasileiro"
-   }
+   "published_at": "2026-12-04T18:03:17Z",
+   "scheduled_at": "2026-12-04T18:00:00Z",
+   "cycle": 1,
+   "trial": false,
+   "ig_media": "18104567843550197"
   },
   {
    "id": "reel-story-licao-01-oi-eu-sou-a-marina-sent-3",
@@ -73115,6 +73113,11 @@
   "2026-12-03T18:00:00Z": {
    "post": "reel-quiz-ser-estar-3-t0-0",
    "media": "18153705574565865",
+   "trial": false
+  },
+  "2026-12-04T18:00:00Z": {
+   "post": "story-licao-01-oi-eu-sou-a-marina-part1",
+   "media": "18104567843550197",
    "trial": false
   }
  },
