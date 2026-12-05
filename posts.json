@@ -1104,7 +1104,7 @@
      }
     }
    ],
-   "status": "rendered",
+   "status": "published",
    "reel_kind": "story",
    "rank": 0,
    "order": 5,
@@ -1115,13 +1115,11 @@
    "duration": 10.02,
    "cta": "bio",
    "cta_plan": "bio",
-   "pending": {
-    "container": "18100962224539650",
-    "slot": "2026-12-05T18:00:00Z",
-    "trial": false,
-    "since": "2026-12-05T18:45:59Z",
-    "caption": "Can you read this? A line from “Oi! Eu sou a Marina”, an A1 story in Brazilian Portuguese\n\nCan you read this?\n\nIn this story: ser & estar, greetings — look how much you can already say!\n\nCould you read it before the English came in?\n\nAll 40 stories are free to read on rumopt.com.\n\nFree 60-second start: 8 words, 4 questions, no sign-up. Link in bio.\n\n#brazilianportuguese #learnportuguese #gradedreader #portuguesebrasileiro #learnbrazilianportuguese"
-   }
+   "published_at": "2026-12-05T18:46:14Z",
+   "scheduled_at": "2026-12-05T18:00:00Z",
+   "cycle": 1,
+   "trial": false,
+   "ig_media": "18130352894313064"
   },
   {
    "id": "meaning-spoken-3-1",
@@ -73126,6 +73124,11 @@
   "2026-12-04T18:00:00Z": {
    "post": "story-licao-01-oi-eu-sou-a-marina-part1",
    "media": "18104567843550197",
+   "trial": false
+  },
+  "2026-12-05T18:00:00Z": {
+   "post": "reel-story-licao-01-oi-eu-sou-a-marina-sent-3",
+   "media": "18130352894313064",
    "trial": false
   }
  },
