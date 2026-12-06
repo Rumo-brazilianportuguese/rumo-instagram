@@ -1290,7 +1290,7 @@
      "kind": "cta"
     }
    ],
-   "status": "rendered",
+   "status": "published",
    "rank": 0,
    "order": 6,
    "gate": "passed",
@@ -1317,13 +1317,11 @@
    ],
    "cta": "bio",
    "cta_plan": "bio",
-   "pending": {
-    "container": "18101059592539650",
-    "slot": "2026-12-06T18:00:00Z",
-    "trial": false,
-    "since": "2026-12-06T18:43:03Z",
-    "caption": "Spoken Brazil in Brazilian Portuguese — guess the meaning\n\nYou'll hear these in Brazil every day Guess what they mean, then swipe.\n\nThe shortcuts of real speech: tá/tô/pra, a gente + ele-form, cadê, and the social sounds.\n\nHow many did you know? Tell us in the comments.\n\nKnow someone learning Portuguese? Send them this one.\n\nFree 60-second start: 8 words, 4 questions, no sign-up. Link in bio.\n\n#brazilianportuguese #learnportuguese #portuguesephrases #learnbrazilianportuguese #brazilianslang"
-   }
+   "published_at": "2026-12-06T18:43:09Z",
+   "scheduled_at": "2026-12-06T18:00:00Z",
+   "cycle": 1,
+   "trial": false,
+   "ig_media": "17916497781477396"
   },
   {
    "id": "reel-meaning-spoken-3-t0",
@@ -73137,6 +73135,11 @@
   "2026-12-05T18:00:00Z": {
    "post": "reel-story-licao-01-oi-eu-sou-a-marina-sent-3",
    "media": "18130352894313064",
+   "trial": false
+  },
+  "2026-12-06T18:00:00Z": {
+   "post": "meaning-spoken-3-1",
+   "media": "17916497781477396",
    "trial": false
   }
  },
