@@ -1375,7 +1375,7 @@
      }
     }
    ],
-   "status": "rendered",
+   "status": "published",
    "reel_kind": "meaning",
    "rank": 0,
    "order": 7,
@@ -1386,13 +1386,11 @@
    "duration": 10.2,
    "cta": "bio",
    "cta_plan": "bio",
-   "pending": {
-    "container": "18101143544539650",
-    "slot": "2026-12-07T18:00:00Z",
-    "trial": false,
-    "since": "2026-12-07T18:08:57Z",
-    "caption": "Spoken Brazil in Brazilian Portuguese — guess the meaning\n\nGuess the meaning before the answer pops up.\n\nThe shortcuts of real speech: tá/tô/pra, a gente + ele-form, cadê, and the social sounds.\n\nDid you know it before the answer came up?\n\nKnow someone learning Portuguese? Send them this one.\n\nFree 60-second start: 8 words, 4 questions, no sign-up. Link in bio.\n\n#brazilianportuguese #learnportuguese #learnbrazilianportuguese #brazilianslang #portuguesebrasileiro"
-   }
+   "published_at": "2026-12-07T18:09:08Z",
+   "scheduled_at": "2026-12-07T18:00:00Z",
+   "cycle": 1,
+   "trial": false,
+   "ig_media": "18101587481689443"
   },
   {
    "id": "examples-pronouns-2",
@@ -73148,6 +73146,11 @@
   "2026-12-06T18:00:00Z": {
    "post": "meaning-spoken-3-1",
    "media": "17916497781477396",
+   "trial": false
+  },
+  "2026-12-07T18:00:00Z": {
+   "post": "reel-meaning-spoken-3-t0",
+   "media": "18101587481689443",
    "trial": false
   }
  },
