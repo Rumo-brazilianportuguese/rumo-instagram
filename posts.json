@@ -1599,7 +1599,7 @@
      "kind": "cta"
     }
    ],
-   "status": "rendered",
+   "status": "published",
    "rank": 0,
    "order": 8,
    "gate": "passed",
@@ -1622,13 +1622,11 @@
    ],
    "cta": "bio",
    "cta_plan": "bio",
-   "pending": {
-    "container": "18101241182539650",
-    "slot": "2026-12-08T18:00:00Z",
-    "trial": false,
-    "since": "2026-12-08T18:54:49Z",
-    "caption": "Subject pronouns in Brazilian Portuguese — How to use them\n\neu, você, ele/ela, nós, vocês, eles/elas — and how você works.\n\nWhich one will you use first?\n\nSave this for your next study session.\n\nFree 60-second start: 8 words, 4 questions, no sign-up. Link in bio.\n\n#brazilianportuguese #learnportuguese #portuguesegrammar #portuguesebrasileiro #studyportuguese"
-   }
+   "published_at": "2026-12-08T18:54:57Z",
+   "scheduled_at": "2026-12-08T18:00:00Z",
+   "cycle": 1,
+   "trial": false,
+   "ig_media": "18081581330737757"
   },
   {
    "id": "reel-quiz3-ser-estar-1",
@@ -73159,6 +73157,11 @@
   "2026-12-07T18:00:00Z": {
    "post": "reel-meaning-spoken-3-t0",
    "media": "18101587481689443",
+   "trial": false
+  },
+  "2026-12-08T18:00:00Z": {
+   "post": "examples-pronouns-2",
+   "media": "18081581330737757",
    "trial": false
   }
  },
