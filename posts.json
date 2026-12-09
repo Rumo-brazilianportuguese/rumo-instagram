@@ -1872,7 +1872,7 @@
      }
     }
    ],
-   "status": "rendered",
+   "status": "published",
    "reel_kind": "quiz3",
    "rank": 0,
    "order": 9,
@@ -1883,13 +1883,11 @@
    "duration": 21.85,
    "cta": "bio",
    "cta_plan": "bio",
-   "pending": {
-    "container": "18101334749539650",
-    "slot": "2026-12-09T18:00:00Z",
-    "trial": false,
-    "since": "2026-12-09T18:27:07Z",
-    "caption": "Ser vs Estar in Brazilian Portuguese — 3-question quiz\n\n3 in a row: Ser or estar?\n\nIdentity vs state: the most important distinction in Portuguese.\n\nHow many of the 3 did you get?\n\nSend this to your study buddy and compare scores.\n\nFree 60-second start: 8 words, 4 questions, no sign-up. Link in bio.\n\n#brazilianportuguese #learnportuguese #portuguesebrasileiro #studyportuguese #learnbrazilianportuguese"
-   }
+   "published_at": "2026-12-09T18:27:18Z",
+   "scheduled_at": "2026-12-09T18:00:00Z",
+   "cycle": 1,
+   "trial": false,
+   "ig_media": "18228964240339911"
   },
   {
    "id": "quiz-ser-estar-2",
@@ -73170,6 +73168,11 @@
   "2026-12-08T18:00:00Z": {
    "post": "examples-pronouns-2",
    "media": "18081581330737757",
+   "trial": false
+  },
+  "2026-12-09T18:00:00Z": {
+   "post": "reel-quiz3-ser-estar-1",
+   "media": "18228964240339911",
    "trial": false
   }
  },
