@@ -2419,11 +2419,44 @@
      "kind": "cta"
     }
    ],
-   "status": "extracted",
+   "status": "rendered",
    "rank": 1,
    "order": 11,
    "gate": "passed",
-   "caption": "Ser vs Estar in Brazilian Portuguese — 4-question quiz\n\nSer or estar? Can you get all 4? Round 2. Pick one, then swipe for the answer.\n\nIdentity vs state: the most important distinction in Portuguese.\n\nHow many did you get right? Tell us in the comments.\n\nSend this to your study buddy and compare scores.\n\nFree 60-second start: 8 words, 4 questions, no sign-up. Link in bio.\n\n#brazilianportuguese #learnportuguese #learnbrazilianportuguese #portuguesegrammar #portuguesebrasileiro"
+   "caption": "Ser vs Estar in Brazilian Portuguese — 4-question quiz\n\nSer or estar? Can you get all 4? Round 2. Pick one, then swipe for the answer.\n\nIdentity vs state: the most important distinction in Portuguese.\n\nHow many did you get right? Tell us in the comments.\n\nSend this to your study buddy and compare scores.\n\nFree 60-second start: 8 words, 4 questions, no sign-up. Link in bio.\n\n#brazilianportuguese #learnportuguese #learnbrazilianportuguese #portuguesegrammar #portuguesebrasileiro",
+   "cta_plan": "bio",
+   "slides_jpg": [
+    "preview/011-quiz-ser-estar-2/01-bio.jpg",
+    "preview/011-quiz-ser-estar-2/02-bio.jpg",
+    "preview/011-quiz-ser-estar-2/03-bio.jpg",
+    "preview/011-quiz-ser-estar-2/04-bio.jpg",
+    "preview/011-quiz-ser-estar-2/05-bio.jpg",
+    "preview/011-quiz-ser-estar-2/06-bio.jpg",
+    "preview/011-quiz-ser-estar-2/07-bio.jpg",
+    "preview/011-quiz-ser-estar-2/08-bio.jpg",
+    "preview/011-quiz-ser-estar-2/09-bio.jpg",
+    "preview/011-quiz-ser-estar-2/10-bio.jpg"
+   ],
+   "alts": [
+    "Ser or estar? Can you get all 4? Round 2. Pick one, then swipe for the answer. SER ESTAR Swipe →",
+    "QUESTION 1 OF 4 Ela  na praia. SER ESTAR Answer on the next slide →",
+    "ANSWER 1 ✓ ESTAR Ela está na praia. location (always!)",
+    "QUESTION 2 OF 4 Eu  inglês. SER ESTAR Answer on the next slide →",
+    "ANSWER 2 ✓ SER Eu sou inglês. origin & nationality",
+    "QUESTION 3 OF 4 Ela  do Rio. SER ESTAR Answer on the next slide →",
+    "ANSWER 3 ✓ SER Ela é do Rio. origin & nationality",
+    "QUESTION 4 OF 4  em casa. SER ESTAR Answer on the next slide →",
+    "ANSWER 4 ✓ ESTAR Estamos em casa. location (always!)",
+    "TRY BRAZILIAN PORTUGUESE FREE Link in bio for the free 60-second start. 8 words · 4 questions · no sign-up · rumopt.com Send this to your study buddy and compare scores. ↗"
+   ],
+   "cta": "bio",
+   "pending": {
+    "container": "18101532077539650",
+    "slot": "2026-12-11T18:00:00Z",
+    "trial": false,
+    "since": "2026-12-11T18:28:05Z",
+    "caption": "Ser vs Estar in Brazilian Portuguese — 4-question quiz\n\nSer or estar? Can you get all 4? Round 2. Pick one, then swipe for the answer.\n\nIdentity vs state: the most important distinction in Portuguese.\n\nHow many did you get right? Tell us in the comments.\n\nSend this to your study buddy and compare scores.\n\nFree 60-second start: 8 words, 4 questions, no sign-up. Link in bio.\n\n#brazilianportuguese #learnportuguese #learnbrazilianportuguese #portuguesegrammar #portuguesebrasileiro"
+   }
   },
   {
    "id": "reel-story-licao-01-oi-eu-sou-a-marina-sent-5",
