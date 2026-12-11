@@ -2419,7 +2419,7 @@
      "kind": "cta"
     }
    ],
-   "status": "rendered",
+   "status": "published",
    "rank": 1,
    "order": 11,
    "gate": "passed",
@@ -2450,13 +2450,11 @@
     "TRY BRAZILIAN PORTUGUESE FREE Link in bio for the free 60-second start. 8 words · 4 questions · no sign-up · rumopt.com Send this to your study buddy and compare scores. ↗"
    ],
    "cta": "bio",
-   "pending": {
-    "container": "18101532077539650",
-    "slot": "2026-12-11T18:00:00Z",
-    "trial": false,
-    "since": "2026-12-11T18:28:05Z",
-    "caption": "Ser vs Estar in Brazilian Portuguese — 4-question quiz\n\nSer or estar? Can you get all 4? Round 2. Pick one, then swipe for the answer.\n\nIdentity vs state: the most important distinction in Portuguese.\n\nHow many did you get right? Tell us in the comments.\n\nSend this to your study buddy and compare scores.\n\nFree 60-second start: 8 words, 4 questions, no sign-up. Link in bio.\n\n#brazilianportuguese #learnportuguese #learnbrazilianportuguese #portuguesegrammar #portuguesebrasileiro"
-   }
+   "published_at": "2026-12-11T18:28:11Z",
+   "scheduled_at": "2026-12-11T18:00:00Z",
+   "cycle": 1,
+   "trial": false,
+   "ig_media": "18133653025759092"
   },
   {
    "id": "reel-story-licao-01-oi-eu-sou-a-marina-sent-5",
@@ -73281,6 +73279,11 @@
   "2026-12-10T18:00:00Z": {
    "post": "reel-quiz-ser-estar-4-t0-0",
    "media": "18123501164281812",
+   "trial": false
+  },
+  "2026-12-11T18:00:00Z": {
+   "post": "quiz-ser-estar-2",
+   "media": "18133653025759092",
    "trial": false
   }
  },
