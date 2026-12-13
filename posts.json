@@ -2741,7 +2741,7 @@
      "story": true
     }
    ],
-   "status": "rendered",
+   "status": "published",
    "rank": 1,
    "order": 13,
    "gate": "passed",
@@ -2766,13 +2766,11 @@
    ],
    "cta": "bio",
    "cta_plan": "bio",
-   "pending": {
-    "container": "18101754677539650",
-    "slot": "2026-12-13T18:00:00Z",
-    "trial": false,
-    "since": "2026-12-13T18:08:01Z",
-    "caption": "5 words from a Portuguese story: “Oi! Eu sou a Marina” (A1)\n\nStory 1 of 40 · level A1\n\nIn this story: ser & estar, greetings — look how much you can already say!\n\nWhich word was new to you?\n\nSave this for your next study session.\n\nAll 40 stories are free to read on rumopt.com.\n\nFree 60-second start: 8 words, 4 questions, no sign-up. Link in bio.\n\n#brazilianportuguese #learnportuguese #gradedreader #portuguesebrasileiro #learnbrazilianportuguese"
-   }
+   "published_at": "2026-12-13T18:08:07Z",
+   "scheduled_at": "2026-12-13T18:00:00Z",
+   "cycle": 1,
+   "trial": false,
+   "ig_media": "17926720389541958"
   },
   {
    "id": "reel-meaning-spoken-3-t1",
@@ -73307,6 +73305,11 @@
   "2026-12-12T18:00:00Z": {
    "post": "reel-story-licao-01-oi-eu-sou-a-marina-sent-5",
    "media": "17979545469176919",
+   "trial": false
+  },
+  "2026-12-13T18:00:00Z": {
+   "post": "words-licao-01-oi-eu-sou-a-marina-1",
+   "media": "17926720389541958",
    "trial": false
   }
  },
