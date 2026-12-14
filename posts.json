@@ -2824,12 +2824,24 @@
      }
     }
    ],
-   "status": "extracted",
+   "status": "rendered",
    "reel_kind": "meaning",
    "rank": 1,
    "order": 14,
    "gate": "passed",
-   "caption": "Spoken Brazil in Brazilian Portuguese — guess the meaning\n\nGuess the meaning before the answer pops up.\n\nThe shortcuts of real speech: tá/tô/pra, a gente + ele-form, cadê, and the social sounds.\n\nDid you know it before the answer came up?\n\nKnow someone learning Portuguese? Send them this one.\n\nFree 60-second start: 8 words, 4 questions, no sign-up. Link in bio.\n\n#brazilianportuguese #learnportuguese #portuguesephrases #learnbrazilianportuguese #brazilianslang"
+   "caption": "Spoken Brazil in Brazilian Portuguese — guess the meaning\n\nGuess the meaning before the answer pops up.\n\nThe shortcuts of real speech: tá/tô/pra, a gente + ele-form, cadê, and the social sounds.\n\nDid you know it before the answer came up?\n\nKnow someone learning Portuguese? Send them this one.\n\nFree 60-second start: 8 words, 4 questions, no sign-up. Link in bio.\n\n#brazilianportuguese #learnportuguese #portuguesephrases #learnbrazilianportuguese #brazilianslang",
+   "cta_plan": "bio",
+   "video": "preview/014-reel-meaning-spoken-3-t1/reel.mp4",
+   "cover": "preview/014-reel-meaning-spoken-3-t1/cover.jpg",
+   "duration": 10.2,
+   "cta": "bio",
+   "pending": {
+    "container": "18101846612539650",
+    "slot": "2026-12-14T18:00:00Z",
+    "trial": false,
+    "since": "2026-12-14T18:24:08Z",
+    "caption": "Spoken Brazil in Brazilian Portuguese — guess the meaning\n\nGuess the meaning before the answer pops up.\n\nThe shortcuts of real speech: tá/tô/pra, a gente + ele-form, cadê, and the social sounds.\n\nDid you know it before the answer came up?\n\nKnow someone learning Portuguese? Send them this one.\n\nFree 60-second start: 8 words, 4 questions, no sign-up. Link in bio.\n\n#brazilianportuguese #learnportuguese #portuguesephrases #learnbrazilianportuguese #brazilianslang"
+   }
   },
   {
    "id": "story-licao-01-oi-eu-sou-a-marina-part2",
