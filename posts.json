@@ -3153,12 +3153,37 @@
      "story": true
     }
    ],
-   "status": "extracted",
+   "status": "rendered",
    "part": 2,
    "rank": 2,
    "order": 15,
    "gate": "passed",
-   "caption": "Oi! Eu sou a Marina — a short A1 story in Brazilian Portuguese, part 2\n\nPart 2. Read the Portuguese first, then check the English.\n\nIn this story: ser & estar, greetings — look how much you can already say!\n\nHow much did you understand before reading the English?\n\nSave this for your next study session.\n\nAll 40 stories are free to read on rumopt.com.\n\nFree 60-second start: 8 words, 4 questions, no sign-up. Link in bio.\n\n#brazilianportuguese #learnportuguese #learnbrazilianportuguese #portuguesereading #gradedreader"
+   "caption": "Oi! Eu sou a Marina — a short A1 story in Brazilian Portuguese, part 2\n\nPart 2. Read the Portuguese first, then check the English.\n\nIn this story: ser & estar, greetings — look how much you can already say!\n\nHow much did you understand before reading the English?\n\nSave this for your next study session.\n\nAll 40 stories are free to read on rumopt.com.\n\nFree 60-second start: 8 words, 4 questions, no sign-up. Link in bio.\n\n#brazilianportuguese #learnportuguese #learnbrazilianportuguese #portuguesereading #gradedreader",
+   "cta_plan": "bio",
+   "slides_jpg": [
+    "preview/015-story-licao-01-oi-eu-sou-a-marina-part2/01-bio.jpg",
+    "preview/015-story-licao-01-oi-eu-sou-a-marina-part2/02-bio.jpg",
+    "preview/015-story-licao-01-oi-eu-sou-a-marina-part2/03-bio.jpg",
+    "preview/015-story-licao-01-oi-eu-sou-a-marina-part2/04-bio.jpg",
+    "preview/015-story-licao-01-oi-eu-sou-a-marina-part2/05-bio.jpg",
+    "preview/015-story-licao-01-oi-eu-sou-a-marina-part2/06-bio.jpg"
+   ],
+   "alts": [
+    "PART 2 · A SHORT STORY IN PORTUGUESE Oi! Eu sou a Marina Read the Portuguese first. The English is underneath. Swipe to read →",
+    "READ IT IN PORTUGUESE · THE ENGLISH IS UNDERNEATH Ela é Sofia. She is Sofia. Sofia é inglesa, de Londres. Sofia is English, from London. Mas hoje ela está aqui, em São Paulo! But today she is here, in São Paulo!",
+    "Sofia está muito bem. Sofia is very well. Ela é professora também. She is a teacher too. Pedro e Sofia são professores. Pedro and Sofia are teachers.",
+    "Sofia é simpática, e o sotaque dela é bonito. Sofia is friendly, and her accent is lovely. o sotaque = the accent Ela é um pouco tímida com o português dela. She is a little shy about her Portuguese.",
+    "Eles são de países diferentes, mas são amigos. They are from different countries, but they are friends. diferentes = different",
+    "TRY BRAZILIAN PORTUGUESE FREE Link in bio for the free 60-second start. 8 words · 4 questions · no sign-up · rumopt.com All 40 stories are free to read on rumopt.com Save this for your next study session."
+   ],
+   "cta": "bio",
+   "pending": {
+    "container": "18102146213539650",
+    "slot": "2026-12-17T18:00:00Z",
+    "trial": false,
+    "since": "2026-12-17T21:09:40Z",
+    "caption": "Oi! Eu sou a Marina — a short A1 story in Brazilian Portuguese, part 2\n\nPart 2. Read the Portuguese first, then check the English.\n\nIn this story: ser & estar, greetings — look how much you can already say!\n\nHow much did you understand before reading the English?\n\nSave this for your next study session.\n\nAll 40 stories are free to read on rumopt.com.\n\nFree 60-second start: 8 words, 4 questions, no sign-up. Link in bio.\n\n#brazilianportuguese #learnportuguese #learnbrazilianportuguese #portuguesereading #gradedreader"
+   }
   },
   {
    "id": "reel-quiz-ser-estar-3-t0-1",
