@@ -3467,7 +3467,7 @@
      "kind": "cta"
     }
    ],
-   "status": "rendered",
+   "status": "published",
    "rank": 1,
    "order": 17,
    "gate": "passed",
@@ -3494,13 +3494,11 @@
    ],
    "cta": "bio",
    "cta_plan": "bio",
-   "pending": {
-    "container": "18102325991539650",
-    "slot": "2026-12-19T18:00:00Z",
-    "trial": false,
-    "since": "2026-12-19T20:13:33Z",
-    "caption": "Spoken Brazil in Brazilian Portuguese — guess the meaning\n\nYou'll hear these in Brazil every day Part 2. Guess what they mean, then swipe.\n\nThe shortcuts of real speech: tá/tô/pra, a gente + ele-form, cadê, and the social sounds.\n\nHow many did you know? Tell us in the comments.\n\nKnow someone learning Portuguese? Send them this one.\n\nFree 60-second start: 8 words, 4 questions, no sign-up. Link in bio.\n\n#brazilianportuguese #learnportuguese #portuguesebrasileiro #portuguesephrases #learnbrazilianportuguese"
-   }
+   "published_at": "2026-12-19T20:13:38Z",
+   "scheduled_at": "2026-12-19T18:00:00Z",
+   "cycle": 1,
+   "trial": false,
+   "ig_media": "18156050485568344"
   },
   {
    "id": "reel-story-licao-02-a-casa-da-ana-sent-1",
@@ -73424,6 +73422,11 @@
   "2026-12-18T18:00:00Z": {
    "post": "reel-quiz-ser-estar-3-t0-1",
    "media": "18026195207731369",
+   "trial": false
+  },
+  "2026-12-19T18:00:00Z": {
+   "post": "meaning-spoken-3-2",
+   "media": "18156050485568344",
    "trial": false
   }
  },
