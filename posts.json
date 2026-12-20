@@ -3566,7 +3566,7 @@
      }
     }
    ],
-   "status": "rendered",
+   "status": "published",
    "reel_kind": "story",
    "rank": 0,
    "order": 18,
@@ -3577,13 +3577,11 @@
    "duration": 10.98,
    "cta": "bio",
    "cta_plan": "bio",
-   "pending": {
-    "container": "18102424742539650",
-    "slot": "2026-12-20T18:00:00Z",
-    "trial": false,
-    "since": "2026-12-20T20:34:11Z",
-    "caption": "Can you read this? A line from “A casa da Ana”, an A1 story in Brazilian Portuguese\n\nCan you read this?\n\nIn this story: morar, trabalhar, ter, gostar de — a life in Portuguese\n\nCould you read it before the English came in?\n\nAll 40 stories are free to read on rumopt.com.\n\nFree 60-second start: 8 words, 4 questions, no sign-up. Link in bio.\n\n#brazilianportuguese #learnportuguese #portuguesebrasileiro #learnbrazilianportuguese #portuguesereading"
-   }
+   "published_at": "2026-12-20T20:34:22Z",
+   "scheduled_at": "2026-12-20T18:00:00Z",
+   "cycle": 1,
+   "trial": false,
+   "ig_media": "18080931974477929"
   },
   {
    "id": "examples-gender-3",
@@ -73435,6 +73433,11 @@
   "2026-12-19T18:00:00Z": {
    "post": "meaning-spoken-3-2",
    "media": "18156050485568344",
+   "trial": false
+  },
+  "2026-12-20T18:00:00Z": {
+   "post": "reel-story-licao-02-a-casa-da-ana-sent-1",
+   "media": "18080931974477929",
    "trial": false
   }
  },
