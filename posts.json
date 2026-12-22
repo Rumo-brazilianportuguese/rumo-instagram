@@ -3790,7 +3790,7 @@
      "kind": "cta"
     }
    ],
-   "status": "rendered",
+   "status": "published",
    "rank": 0,
    "order": 19,
    "gate": "passed",
@@ -3813,13 +3813,11 @@
    ],
    "cta": "bio",
    "cta_plan": "bio",
-   "pending": {
-    "container": "18102593285539650",
-    "slot": "2026-12-22T18:00:00Z",
-    "trial": false,
-    "since": "2026-12-22T19:00:28Z",
-    "caption": "Noun gender & articles in Brazilian Portuguese — The two groups that break the rule\n\no/a, os/as, um/uma — every noun is masculine or feminine.\n\nWhich one will you use first?\n\nSave this for your next study session.\n\nFree 60-second start: 8 words, 4 questions, no sign-up. Link in bio.\n\n#brazilianportuguese #learnportuguese #learnbrazilianportuguese #portuguesegrammar #portuguesebrasileiro"
-   }
+   "published_at": "2026-12-22T19:00:34Z",
+   "scheduled_at": "2026-12-22T18:00:00Z",
+   "cycle": 1,
+   "trial": false,
+   "ig_media": "18054679526819484"
   },
   {
    "id": "reel-meaning-spoken-3-t2",
@@ -73446,6 +73444,11 @@
   "2026-12-20T18:00:00Z": {
    "post": "reel-story-licao-02-a-casa-da-ana-sent-1",
    "media": "18080931974477929",
+   "trial": false
+  },
+  "2026-12-22T18:00:00Z": {
+   "post": "examples-gender-3",
+   "media": "18054679526819484",
    "trial": false
   }
  },
