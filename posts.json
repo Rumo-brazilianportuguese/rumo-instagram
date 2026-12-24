@@ -4317,11 +4317,44 @@
      "kind": "cta"
     }
    ],
-   "status": "extracted",
+   "status": "rendered",
    "rank": 2,
    "order": 21,
    "gate": "passed",
-   "caption": "Ser vs Estar in Brazilian Portuguese — 4-question quiz\n\nSer or estar? Can you get all 4? Round 3. Pick one, then swipe for the answer.\n\nIdentity vs state: the most important distinction in Portuguese.\n\nHow many did you get right? Tell us in the comments.\n\nSend this to your study buddy and compare scores.\n\nFree 60-second start: 8 words, 4 questions, no sign-up. Link in bio.\n\n#brazilianportuguese #learnportuguese #portuguesebrasileiro #studyportuguese #learnbrazilianportuguese"
+   "caption": "Ser vs Estar in Brazilian Portuguese — 4-question quiz\n\nSer or estar? Can you get all 4? Round 3. Pick one, then swipe for the answer.\n\nIdentity vs state: the most important distinction in Portuguese.\n\nHow many did you get right? Tell us in the comments.\n\nSend this to your study buddy and compare scores.\n\nFree 60-second start: 8 words, 4 questions, no sign-up. Link in bio.\n\n#brazilianportuguese #learnportuguese #portuguesebrasileiro #studyportuguese #learnbrazilianportuguese",
+   "cta_plan": "bio",
+   "slides_jpg": [
+    "preview/021-quiz-ser-estar-3/01-bio.jpg",
+    "preview/021-quiz-ser-estar-3/02-bio.jpg",
+    "preview/021-quiz-ser-estar-3/03-bio.jpg",
+    "preview/021-quiz-ser-estar-3/04-bio.jpg",
+    "preview/021-quiz-ser-estar-3/05-bio.jpg",
+    "preview/021-quiz-ser-estar-3/06-bio.jpg",
+    "preview/021-quiz-ser-estar-3/07-bio.jpg",
+    "preview/021-quiz-ser-estar-3/08-bio.jpg",
+    "preview/021-quiz-ser-estar-3/09-bio.jpg",
+    "preview/021-quiz-ser-estar-3/10-bio.jpg"
+   ],
+   "alts": [
+    "Ser or estar? Can you get all 4? Round 3. Pick one, then swipe for the answer. SER ESTAR Swipe →",
+    "QUESTION 1 OF 4 Ela  professora. SER ESTAR Answer on the next slide →",
+    "ANSWER 1 ✓ SER Ela é professora. profession",
+    "QUESTION 2 OF 4 O café  frio. SER ESTAR Answer on the next slide →",
+    "ANSWER 2 ✓ ESTAR O café está frio. temporary conditions",
+    "QUESTION 3 OF 4 A loja  fechada. SER ESTAR Answer on the next slide →",
+    "ANSWER 3 ✓ ESTAR A loja está fechada. temporary conditions",
+    "QUESTION 4 OF 4 Ele  médico. SER ESTAR Answer on the next slide →",
+    "ANSWER 4 ✓ SER Ele é médico. profession",
+    "TRY BRAZILIAN PORTUGUESE FREE Link in bio for the free 60-second start. 8 words · 4 questions · no sign-up · rumopt.com Send this to your study buddy and compare scores. ↗"
+   ],
+   "cta": "bio",
+   "pending": {
+    "container": "18102790943539650",
+    "slot": "2026-12-24T18:00:00Z",
+    "trial": false,
+    "since": "2026-12-24T18:29:31Z",
+    "caption": "Ser vs Estar in Brazilian Portuguese — 4-question quiz\n\nSer or estar? Can you get all 4? Round 3. Pick one, then swipe for the answer.\n\nIdentity vs state: the most important distinction in Portuguese.\n\nHow many did you get right? Tell us in the comments.\n\nSend this to your study buddy and compare scores.\n\nFree 60-second start: 8 words, 4 questions, no sign-up. Link in bio.\n\n#brazilianportuguese #learnportuguese #portuguesebrasileiro #studyportuguese #learnbrazilianportuguese"
+   }
   },
   {
    "id": "reel-story-licao-02-a-casa-da-ana-sent-10",
