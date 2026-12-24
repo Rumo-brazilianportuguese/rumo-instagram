@@ -4317,7 +4317,7 @@
      "kind": "cta"
     }
    ],
-   "status": "rendered",
+   "status": "published",
    "rank": 2,
    "order": 21,
    "gate": "passed",
@@ -4348,13 +4348,11 @@
     "TRY BRAZILIAN PORTUGUESE FREE Link in bio for the free 60-second start. 8 words · 4 questions · no sign-up · rumopt.com Send this to your study buddy and compare scores. ↗"
    ],
    "cta": "bio",
-   "pending": {
-    "container": "18102790943539650",
-    "slot": "2026-12-24T18:00:00Z",
-    "trial": false,
-    "since": "2026-12-24T18:29:31Z",
-    "caption": "Ser vs Estar in Brazilian Portuguese — 4-question quiz\n\nSer or estar? Can you get all 4? Round 3. Pick one, then swipe for the answer.\n\nIdentity vs state: the most important distinction in Portuguese.\n\nHow many did you get right? Tell us in the comments.\n\nSend this to your study buddy and compare scores.\n\nFree 60-second start: 8 words, 4 questions, no sign-up. Link in bio.\n\n#brazilianportuguese #learnportuguese #portuguesebrasileiro #studyportuguese #learnbrazilianportuguese"
-   }
+   "published_at": "2026-12-24T18:29:38Z",
+   "scheduled_at": "2026-12-24T18:00:00Z",
+   "cycle": 1,
+   "trial": false,
+   "ig_media": "18138781417754710"
   },
   {
    "id": "reel-story-licao-02-a-casa-da-ana-sent-10",
@@ -73529,6 +73527,11 @@
   "2026-12-23T18:00:00Z": {
    "post": "reel-quiz-ser-estar-4-t0-1",
    "media": "18152688202569469",
+   "trial": false
+  },
+  "2026-12-24T18:00:00Z": {
+   "post": "quiz-ser-estar-3",
+   "media": "18138781417754710",
    "trial": false
   }
  },
