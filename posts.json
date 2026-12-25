@@ -4420,7 +4420,7 @@
      }
     }
    ],
-   "status": "rendered",
+   "status": "published",
    "reel_kind": "story",
    "rank": 1,
    "order": 22,
@@ -4431,13 +4431,11 @@
    "cover": "preview/022-reel-story-licao-02-a-casa-da-ana-sent-10/cover.jpg",
    "duration": 10.66,
    "cta": "bio",
-   "pending": {
-    "container": "18102912368539650",
-    "slot": "2026-12-25T18:00:00Z",
-    "trial": false,
-    "since": "2026-12-25T21:56:19Z",
-    "caption": "Can you read this? A line from “A casa da Ana”, an A1 story in Brazilian Portuguese\n\nCan you read this?\n\nIn this story: morar, trabalhar, ter, gostar de — a life in Portuguese\n\nCould you read it before the English came in?\n\nAll 40 stories are free to read on rumopt.com.\n\nFree 60-second start: 8 words, 4 questions, no sign-up. Link in bio.\n\n#brazilianportuguese #learnportuguese #portuguesebrasileiro #learnbrazilianportuguese #portuguesereading"
-   }
+   "published_at": "2026-12-25T21:56:31Z",
+   "scheduled_at": "2026-12-25T18:00:00Z",
+   "cycle": 1,
+   "trial": false,
+   "ig_media": "18458738086134760"
   },
   {
    "id": "words-licao-01-oi-eu-sou-a-marina-2",
@@ -73544,6 +73542,11 @@
   "2026-12-24T18:00:00Z": {
    "post": "quiz-ser-estar-3",
    "media": "18138781417754710",
+   "trial": false
+  },
+  "2026-12-25T18:00:00Z": {
+   "post": "reel-story-licao-02-a-casa-da-ana-sent-10",
+   "media": "18458738086134760",
    "trial": false
   }
  },
