@@ -4639,7 +4639,7 @@
      "story": true
     }
    ],
-   "status": "rendered",
+   "status": "published",
    "rank": 2,
    "order": 23,
    "gate": "passed",
@@ -4664,13 +4664,11 @@
     "TRY BRAZILIAN PORTUGUESE FREE Link in bio for the free 60-second start. 8 words · 4 questions · no sign-up · rumopt.com All 40 stories are free to read on rumopt.com Save this for your next study session."
    ],
    "cta": "bio",
-   "pending": {
-    "container": "18103001276539650",
-    "slot": "2026-12-26T18:00:00Z",
-    "trial": false,
-    "since": "2026-12-26T20:48:24Z",
-    "caption": "5 words from a Portuguese story: “Oi! Eu sou a Marina” (A1)\n\nStory 1 of 40 · level A1\n\nIn this story: ser & estar, greetings — look how much you can already say!\n\nWhich word was new to you?\n\nSave this for your next study session.\n\nAll 40 stories are free to read on rumopt.com.\n\nFree 60-second start: 8 words, 4 questions, no sign-up. Link in bio.\n\n#brazilianportuguese #learnportuguese #learnbrazilianportuguese #portuguesereading #gradedreader"
-   }
+   "published_at": "2026-12-26T20:48:31Z",
+   "scheduled_at": "2026-12-26T18:00:00Z",
+   "cycle": 1,
+   "trial": false,
+   "ig_media": "17926372434467468"
   },
   {
    "id": "reel-meaning-spoken-3-t2",
@@ -73574,6 +73572,11 @@
   "2026-12-25T18:00:00Z": {
    "post": "reel-story-licao-02-a-casa-da-ana-sent-10",
    "media": "18458738086134760",
+   "trial": false
+  },
+  "2026-12-26T18:00:00Z": {
+   "post": "words-licao-01-oi-eu-sou-a-marina-2",
+   "media": "17926372434467468",
    "trial": false
   }
  },
