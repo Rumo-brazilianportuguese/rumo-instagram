@@ -4722,12 +4722,24 @@
      }
     }
    ],
-   "status": "extracted",
+   "status": "rendered",
    "reel_kind": "meaning",
    "rank": 2,
    "order": 24,
    "gate": "passed",
-   "caption": "Spoken Brazil in Brazilian Portuguese — guess the meaning\n\nGuess the meaning before the answer pops up.\n\nThe shortcuts of real speech: tá/tô/pra, a gente + ele-form, cadê, and the social sounds.\n\nDid you know it before the answer came up?\n\nKnow someone learning Portuguese? Send them this one.\n\nFree 60-second start: 8 words, 4 questions, no sign-up. Link in bio.\n\n#brazilianportuguese #learnportuguese #brazilianslang #portuguesebrasileiro #portuguesephrases"
+   "caption": "Spoken Brazil in Brazilian Portuguese — guess the meaning\n\nGuess the meaning before the answer pops up.\n\nThe shortcuts of real speech: tá/tô/pra, a gente + ele-form, cadê, and the social sounds.\n\nDid you know it before the answer came up?\n\nKnow someone learning Portuguese? Send them this one.\n\nFree 60-second start: 8 words, 4 questions, no sign-up. Link in bio.\n\n#brazilianportuguese #learnportuguese #brazilianslang #portuguesebrasileiro #portuguesephrases",
+   "cta_plan": "bio",
+   "video": "preview/024-reel-meaning-spoken-3-t2/reel.mp4",
+   "cover": "preview/024-reel-meaning-spoken-3-t2/cover.jpg",
+   "duration": 10.2,
+   "cta": "bio",
+   "pending": {
+    "container": "18103120658539650",
+    "slot": "2026-12-27T18:00:00Z",
+    "trial": false,
+    "since": "2026-12-27T21:24:48Z",
+    "caption": "Spoken Brazil in Brazilian Portuguese — guess the meaning\n\nGuess the meaning before the answer pops up.\n\nThe shortcuts of real speech: tá/tô/pra, a gente + ele-form, cadê, and the social sounds.\n\nDid you know it before the answer came up?\n\nKnow someone learning Portuguese? Send them this one.\n\nFree 60-second start: 8 words, 4 questions, no sign-up. Link in bio.\n\n#brazilianportuguese #learnportuguese #brazilianslang #portuguesebrasileiro #portuguesephrases"
+   }
   },
   {
    "id": "story-licao-02-a-casa-da-ana-part1",
