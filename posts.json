@@ -4952,7 +4952,7 @@
      "story": true
     }
    ],
-   "status": "rendered",
+   "status": "published",
    "part": 1,
    "rank": 1,
    "order": 25,
@@ -4976,13 +4976,11 @@
    ],
    "cta": "bio",
    "cta_plan": "bio",
-   "pending": {
-    "container": "18103302977539650",
-    "slot": "2026-12-29T18:00:00Z",
-    "trial": false,
-    "since": "2026-12-29T18:42:46Z",
-    "caption": "A casa da Ana — a short A1 story in Brazilian Portuguese, part 1\n\nPart 1. Read the Portuguese first, then check the English.\n\nIn this story: morar, trabalhar, ter, gostar de — a life in Portuguese\n\nHow much did you understand before reading the English?\n\nSave this for your next study session.\n\nAll 40 stories are free to read on rumopt.com.\n\nFree 60-second start: 8 words, 4 questions, no sign-up. Link in bio.\n\n#brazilianportuguese #learnportuguese #gradedreader #portuguesebrasileiro #learnbrazilianportuguese"
-   }
+   "published_at": "2026-12-29T18:42:53Z",
+   "scheduled_at": "2026-12-29T18:00:00Z",
+   "cycle": 1,
+   "trial": false,
+   "ig_media": "18123284486605593"
   },
   {
    "id": "reel-quiz3-ser-estar-2",
@@ -73600,6 +73598,11 @@
   "2026-12-27T18:00:00Z": {
    "post": "reel-meaning-spoken-3-t2",
    "media": "18144219698503388",
+   "trial": false
+  },
+  "2026-12-29T18:00:00Z": {
+   "post": "story-licao-02-a-casa-da-ana-part1",
+   "media": "18123284486605593",
    "trial": false
   }
  },
