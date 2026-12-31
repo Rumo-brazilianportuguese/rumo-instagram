@@ -5272,11 +5272,36 @@
      "kind": "cta"
     }
    ],
-   "status": "extracted",
+   "status": "rendered",
    "rank": 10,
    "order": 27,
    "gate": "passed",
-   "caption": "Spoken Brazil in Brazilian Portuguese — guess the meaning\n\na gente: the “we” you'll actually hear Guess the meaning, then swipe.\n\nThe shortcuts of real speech: tá/tô/pra, a gente + ele-form, cadê, and the social sounds.\n\nHow many did you know? Tell us in the comments.\n\nKnow someone learning Portuguese? Send them this one.\n\nFree 60-second start: 8 words, 4 questions, no sign-up. Link in bio.\n\n#brazilianportuguese #learnportuguese #learnbrazilianportuguese #brazilianslang #portuguesebrasileiro"
+   "caption": "Spoken Brazil in Brazilian Portuguese — guess the meaning\n\na gente: the “we” you'll actually hear Guess the meaning, then swipe.\n\nThe shortcuts of real speech: tá/tô/pra, a gente + ele-form, cadê, and the social sounds.\n\nHow many did you know? Tell us in the comments.\n\nKnow someone learning Portuguese? Send them this one.\n\nFree 60-second start: 8 words, 4 questions, no sign-up. Link in bio.\n\n#brazilianportuguese #learnportuguese #learnbrazilianportuguese #brazilianslang #portuguesebrasileiro",
+   "cta_plan": "bio",
+   "slides_jpg": [
+    "preview/027-meaning-spoken-2-1/01-bio.jpg",
+    "preview/027-meaning-spoken-2-1/02-bio.jpg",
+    "preview/027-meaning-spoken-2-1/03-bio.jpg",
+    "preview/027-meaning-spoken-2-1/04-bio.jpg",
+    "preview/027-meaning-spoken-2-1/05-bio.jpg",
+    "preview/027-meaning-spoken-2-1/06-bio.jpg"
+   ],
+   "alts": [
+    "a gente: the “we” you'll actually hear Guess the meaning, then swipe. BR Your Brazilian friend Swipe →",
+    "BR Your Brazilian friend A gente se vê amanhã! 18:04 What does it mean? Swipe →",
+    "BR Your Brazilian friend A gente se vê amanhã! 18:04 see you tomorrow (lit. we see each other)",
+    "BR Your Brazilian friend A gente vai? A gente combinou às oito. 18:04 What does it mean? Swipe →",
+    "BR Your Brazilian friend A gente vai? A gente combinou às oito. 18:04 always the ele/ela verb form — never \"a gente vamos\"",
+    "TRY BRAZILIAN PORTUGUESE FREE Link in bio for the free 60-second start. 8 words · 4 questions · no sign-up · rumopt.com Know someone learning Portuguese? Send them this one. ↗"
+   ],
+   "cta": "bio",
+   "pending": {
+    "container": "18103527458539650",
+    "slot": "2026-12-31T18:00:00Z",
+    "trial": false,
+    "since": "2026-12-31T18:35:33Z",
+    "caption": "Spoken Brazil in Brazilian Portuguese — guess the meaning\n\na gente: the “we” you'll actually hear Guess the meaning, then swipe.\n\nThe shortcuts of real speech: tá/tô/pra, a gente + ele-form, cadê, and the social sounds.\n\nHow many did you know? Tell us in the comments.\n\nKnow someone learning Portuguese? Send them this one.\n\nFree 60-second start: 8 words, 4 questions, no sign-up. Link in bio.\n\n#brazilianportuguese #learnportuguese #learnbrazilianportuguese #brazilianslang #portuguesebrasileiro"
+   }
   },
   {
    "id": "reel-story-licao-03-no-restaurante-do-joao-sent-6",
