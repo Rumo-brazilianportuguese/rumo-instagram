@@ -5272,7 +5272,7 @@
      "kind": "cta"
     }
    ],
-   "status": "rendered",
+   "status": "published",
    "rank": 10,
    "order": 27,
    "gate": "passed",
@@ -5295,13 +5295,11 @@
     "TRY BRAZILIAN PORTUGUESE FREE Link in bio for the free 60-second start. 8 words · 4 questions · no sign-up · rumopt.com Know someone learning Portuguese? Send them this one. ↗"
    ],
    "cta": "bio",
-   "pending": {
-    "container": "18103527458539650",
-    "slot": "2026-12-31T18:00:00Z",
-    "trial": false,
-    "since": "2026-12-31T18:35:33Z",
-    "caption": "Spoken Brazil in Brazilian Portuguese — guess the meaning\n\na gente: the “we” you'll actually hear Guess the meaning, then swipe.\n\nThe shortcuts of real speech: tá/tô/pra, a gente + ele-form, cadê, and the social sounds.\n\nHow many did you know? Tell us in the comments.\n\nKnow someone learning Portuguese? Send them this one.\n\nFree 60-second start: 8 words, 4 questions, no sign-up. Link in bio.\n\n#brazilianportuguese #learnportuguese #learnbrazilianportuguese #brazilianslang #portuguesebrasileiro"
-   }
+   "published_at": "2026-12-31T18:35:40Z",
+   "scheduled_at": "2026-12-31T18:00:00Z",
+   "cycle": 1,
+   "trial": false,
+   "ig_media": "18131665880489797"
   },
   {
    "id": "reel-story-licao-03-no-restaurante-do-joao-sent-6",
@@ -73691,6 +73689,11 @@
   "2026-12-30T18:00:00Z": {
    "post": "reel-quiz-ser-estar-3-t1-0",
    "media": "18126242351283413",
+   "trial": false
+  },
+  "2026-12-31T18:00:00Z": {
+   "post": "meaning-spoken-2-1",
+   "media": "18131665880489797",
    "trial": false
   }
  },
