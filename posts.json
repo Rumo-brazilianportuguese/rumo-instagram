@@ -5367,7 +5367,7 @@
      }
     }
    ],
-   "status": "rendered",
+   "status": "published",
    "reel_kind": "story",
    "rank": 0,
    "order": 28,
@@ -5378,13 +5378,11 @@
    "duration": 10.66,
    "cta": "bio",
    "cta_plan": "bio",
-   "pending": {
-    "container": "18103695869539650",
-    "slot": "2027-01-01T18:00:00Z",
-    "trial": false,
-    "since": "2027-01-01T22:44:29Z",
-    "caption": "Can you read this? A line from “No restaurante do João”, an A1 story in Brazilian Portuguese\n\nCan you read this?\n\nIn this story: comer, beber, querer, poder + question words\n\nCould you read it before the English came in?\n\nAll 40 stories are free to read on rumopt.com.\n\nFree 60-second start: 8 words, 4 questions, no sign-up. Link in bio.\n\n#brazilianportuguese #learnportuguese #portuguesereading #gradedreader #portuguesebrasileiro"
-   }
+   "published_at": "2027-01-01T22:44:52Z",
+   "scheduled_at": "2027-01-01T18:00:00Z",
+   "cycle": 1,
+   "trial": false,
+   "ig_media": "17880726507594953"
   },
   {
    "id": "examples-contractions-2",
@@ -73702,6 +73700,11 @@
   "2026-12-31T18:00:00Z": {
    "post": "meaning-spoken-2-1",
    "media": "18131665880489797",
+   "trial": false
+  },
+  "2027-01-01T18:00:00Z": {
+   "post": "reel-story-licao-03-no-restaurante-do-joao-sent-6",
+   "media": "17880726507594953",
    "trial": false
   }
  },
